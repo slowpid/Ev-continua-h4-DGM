@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nosotros — Heladería Slowpoke</title>
+  <meta name="description" content="Conoce la historia, misión y valores de Heladería Slowpoke. Helados artesanales con ingredientes naturales." />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo.png" alt=""/><span>Heladería <em>Slowpoke</em></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="promociones.html">Promociones</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="openCart" aria-label="Carrito">
+          <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="badge" id="cartCount" style="display:none">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div>
+        <h1 style="font-size:clamp(2rem,3.5vw,3rem)">Una pausa dulce<br>en un mundo apurado.</h1>
+        <p style="color:var(--ink-soft);font-size:1.1rem">Heladería Slowpoke nació en 2018 con una idea simple: hacer helados con calma, ingredientes reales y mucho cariño. Nuestro nombre celebra ese ritmo relajado que tanto nos gusta defender.</p>
+        <p style="color:var(--ink-soft)">Trabajamos con leche fresca local, fruta de temporada y recetas que perfeccionamos lote a lote. Cada cono es una pequeña invitación a tomarte un respiro.</p>
+        <a class="btn btn-primary" href="menu.html">Conocer el menú</a>
+      </div>
+      <img src="assets/images/mascot-hero.png" alt="Mascota Slowpoke" style="background: radial-gradient(circle, var(--pink-100), transparent 70%); padding: 20px;"/>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--pink-50)">
+    <div class="container">
+      <h2 class="section-title">Nuestra misión y valores</h2>
+      <p class="section-sub">Cuatro principios que guían cada cono que servimos.</p>
+      <div class="values">
+        <div class="value"><div class="ico">🌱</div><h4>Ingredientes naturales</h4><p>Sin colorantes artificiales ni conservantes. Solo cosas reales.</p></div>
+        <div class="value"><div class="ico">🤝</div><h4>Comunidad local</h4><p>Compramos a productores locales y devolvemos lo recibido.</p></div>
+        <div class="value"><div class="ico">😌</div><h4>Hecho con calma</h4><p>El buen sabor toma tiempo. Nosotros no tenemos prisa.</p></div>
+        <div class="value"><div class="ico">💗</div><h4>Momentos felices</h4><p>Cada visita debería sentirse como un mini día libre.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:780px;text-align:center">
+      <h2 class="section-title">Nuestra filosofía</h2>
+      <p style="color:var(--ink-soft);font-size:1.1rem">Creemos que el helado es más que un postre: es una pausa, un mimo, un recuerdo de infancia. Por eso diseñamos cada sabor para que se sienta como un abrazo. Lento, suave y reconfortante. Como nuestra mascota.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><div class="brand" style="color:white"><img src="assets/images/logo.png" alt="" style="width:40px;height:40px"/> <span>Heladería <em style="color:var(--pink-300)">Slowpoke</em></span></div><p style="margin-top:12px;max-width:300px">Helados artesanales hechos con calma.</p></div>
+      <div><h4>Explorar</h4><ul><li><a href="menu.html">Menú</a></li><li><a href="promociones.html">Promociones</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Visítanos</h4><ul><li>Av. Helados 123, Centro</li><li>Lun–Dom · 11:00 – 22:00</li><li>+1 (555) 010-1234</li></ul></div>
+      <div><h4>Síguenos</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">TikTok</a></li><li><a href="#">Facebook</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">© <span class="year"></span> Heladería Slowpoke · Hecho con cariño 🍓</div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head"><h3>Tu carrito</h3><button class="icon-btn" id="closeCart" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot"><div class="total"><span>Total</span><strong id="cartTotal">$0.00</strong></div><button class="btn btn-primary" id="checkoutBtn" style="width:100%">Finalizar pedido</button></div>
+  </aside>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

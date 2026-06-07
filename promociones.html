@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Promociones — Heladería Slowpoke</title>
+  <meta name="description" content="Combos, ofertas semanales y ediciones de temporada en Heladería Slowpoke." />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo.png" alt=""/><span>Heladería <em>Slowpoke</em></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="promociones.html">Promociones</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="openCart" aria-label="Carrito">
+          <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg>
+          <span class="badge" id="cartCount" style="display:none">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Promociones dulces</h1>
+      <p class="section-sub">Pequeños placeres con descuentos enormes. Cambian cada semana.</p>
+
+      <div class="promo-grid">
+        <div class="promo-card"><span class="tag">2x1</span><h3>Martes Rosados</h3><p>Dos conos clásicos al precio de uno todos los martes.</p><div class="price"><span class="now">$3.50</span><span class="old">$7.00</span></div></div>
+        <div class="promo-card blue"><span class="tag">Combo familiar</span><h3>Cuarteto Relax</h3><p>4 bolas a elección + 4 mini conos. Perfecto para compartir.</p><div class="price"><span class="now">$12.90</span><span class="old">$16.00</span></div></div>
+        <div class="promo-card purple"><span class="tag">Edición limitada</span><h3>Sweet Dreams</h3><p>Swirl pastel con destellos comestibles. Solo este mes.</p><div class="price"><span class="now">$5.90</span></div></div>
+        <div class="promo-card"><span class="tag">Combo dúo</span><h3>Slowpoke para dos</h3><p>Sundae Rosado + Milkshake de fresa.</p><div class="price"><span class="now">$8.90</span><span class="old">$10.00</span></div></div>
+        <div class="promo-card blue"><span class="tag">Happy hour</span><h3>De 4 a 6 pm</h3><p>20% de descuento en todos los helados premium.</p><div class="price"><span class="now">-20%</span></div></div>
+        <div class="promo-card purple"><span class="tag">Estacional</span><h3>Otoño Cálido</h3><p>Calabaza otoñal con un toque de canela artesanal.</p><div class="price"><span class="now">$4.30</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--pink-50)">
+    <div class="container">
+      <h2 class="section-title">Productos destacados</h2>
+      <p class="section-sub">Los más amados por nuestros clientes.</p>
+      <div class="product-grid" id="bestGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><div class="brand" style="color:white"><img src="assets/images/logo.png" alt="" style="width:40px;height:40px"/> <span>Heladería <em style="color:var(--pink-300)">Slowpoke</em></span></div><p style="margin-top:12px;max-width:300px">Helados artesanales hechos con calma.</p></div>
+      <div><h4>Explorar</h4><ul><li><a href="menu.html">Menú</a></li><li><a href="promociones.html">Promociones</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Visítanos</h4><ul><li>Av. Helados 123, Centro</li><li>Lun–Dom · 11:00 – 22:00</li><li>+1 (555) 010-1234</li></ul></div>
+      <div><h4>Síguenos</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">TikTok</a></li><li><a href="#">Facebook</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">© <span class="year"></span> Heladería Slowpoke · Hecho con cariño 🍓</div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head"><h3>Tu carrito</h3><button class="icon-btn" id="closeCart" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot"><div class="total"><span>Total</span><strong id="cartTotal">$0.00</strong></div><button class="btn btn-primary" id="checkoutBtn" style="width:100%">Finalizar pedido</button></div>
+  </aside>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
